@@ -12,6 +12,7 @@
 #####[【特稿】试图挽救民族危机 习近平与其他中共领导不同](https://github.com/znianw/1click/issues/12)
 #####[【特稿】抛弃中共 习近平可望青史留名](https://github.com/znianw/1click/issues/11)
 <hr></hr>
+#####[毒食品为何屡禁不止？澄清谎言与疑问合集](https://github.com/znianw/truth/issues/9)
 #####[【独家】揭秘中共庞大系统专窃西方机密](https://github.com/znianw/1click/issues/2)
 #####[【完整版】谷俊山大案背后的较量](https://github.com/znianw/1click/issues/3)
 #####[【完整版】惨烈国家级剧斗 习江股市决战](https://github.com/znianw/1click/issues/4)
