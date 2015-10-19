@@ -6,8 +6,8 @@
 <a href="http://git.io/HNvvvQ"><img src="https://cloud.githubusercontent.com/assets/13546896/8962834/542bc3b2-35f7-11e5-8cd8-d275cecec187.jpg" width="200"  height="60"></a>
 <a href="http://git.io/2S1IBQ" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/8963614/a7cea12a-35fb-11e5-8285-2c052e5ea386.jpg" width="200"  height="60" ></a>
 <hr></hr>
+#####[【系列特稿】中共卖国·大好河山拱手送人·史上最大卖国政权](https://github.com/znianw/video/issues/1)
 #####[【系列特稿】中共亡党危机](https://github.com/znianw/1click/issues/14)
-#####[【系列特稿】中共卖国·大好河山拱手送人·史上最大卖国政权](https://github.com/znianw/1click/issues/8)
 #####[【完整版】“擒贼先擒王 抓捕江泽民”系列报导](https://github.com/znianw/1click/issues/13)
 #####[【特稿】试图挽救民族危机 习近平与其他中共领导不同](https://github.com/znianw/1click/issues/12)
 #####[【特稿】抛弃中共 习近平可望青史留名](https://github.com/znianw/1click/issues/11)
