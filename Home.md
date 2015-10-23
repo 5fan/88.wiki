@@ -8,7 +8,7 @@
 <hr></hr>
 #####[【系列特稿】中共卖国·大好河山拱手送人·史上最大卖国政权](https://github.com/znianw/video/issues/1)
 #####[【系列特稿】中共亡党危机](https://github.com/znianw/video/issues/7)
-#####[【完整版】“擒贼先擒王 抓捕江泽民”系列报导](https://github.com/znianw/1click/issues/13)
+#####[【完整版】“擒贼先擒王 抓捕江泽民”系列报导](https://github.com/znianw/video/issues/8)
 #####[【独家】沈阳陆军总院实习医生亲历活摘器官](https://github.com/znianw/video/issues/6)
 <hr></hr>
 #####[【真相特刊】毒食品为何屡禁不止？澄清谎言与疑问合集](https://github.com/znianw/truth/issues/9)
