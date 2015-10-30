@@ -1,5 +1,5 @@
-<a href="https://github.com/ogate/ogate/blob/master/README.md" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/10856526/a44ea272-7f1e-11e5-87a7-b84526a789d7.jpg" width="600"  height="336"></a>
 ★ 本站永久网址 http://Git.io/88 ★ 敬请收藏 ★
+<a href="https://github.com/ogate/ogate/blob/master/README.md" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/10856526/a44ea272-7f1e-11e5-87a7-b84526a789d7.jpg" width="600"  height="336"></a>
 ###一键翻墙 ★ 简单快速的翻墙软件 ★ 即时更新
 ✓完全免费 &nbsp;&nbsp;&nbsp; ✓免安装  &nbsp;&nbsp;&nbsp;  ✓无插件无广告
 
