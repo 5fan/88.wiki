@@ -12,7 +12,6 @@
 <a href="http://pan.baidu.com/s/1mgHyl5m" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/10779254/9a62c6f6-7d04-11e5-816f-d0f05f53bb01.jpg" width="310"  height="67"></a>
 <a href="http://pan.baidu.com/s/1nt4Aanf"><img src="https://cloud.githubusercontent.com/assets/13546896/9559326/0e1dcbf8-4dcc-11e5-97d1-5ba21e49e5da.jpg" width="310"  height="124"></a>
 <a href="http://pan.baidu.com/s/1nt7rZVr" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/9559346/7cc2bd7a-4dcc-11e5-922a-8a36d2b12730.jpg" width="310"  height="124"></a>
-<hr></hr>
 ####② 禁闻快览
 #####[【系列特稿】中共卖国·大好河山拱手送人·史上最大卖国政权](https://github.com/znianw/video/issues/1)
 #####[【系列特稿】中共亡党危机](https://github.com/znianw/video/issues/7)
