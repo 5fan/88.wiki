@@ -7,8 +7,7 @@
 <a href="http://git.io/2S1IBQ" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/8963614/a7cea12a-35fb-11e5-8285-2c052e5ea386.jpg" width="200"  height="60" ></a>
 <hr></hr>
 ####① 精彩禁片在线观看（支持百度云盘下载）
-<a href="https://github.com/ogate/ogate/blob/master/README.md" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/10860425/389478a2-7f3e-11e5-9f12-c7b910f74d9c.jpg" width="620"  height="276"></a>
-<hr></hr>
+<a href="https://github.com/ogate/ogate/blob/master/README.md" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/10860425/389478a2-7f3e-11e5-9f12-c7b910f74d9c.jpg" width="620"  height="276"></a><hr></hr>
 <a href="http://50.23.99.224/index.html" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/10779188/af07689c-7d03-11e5-8034-0fa4e365b837.jpg" width="310"  height="67"></a>
 <a href="http://pan.baidu.com/s/1mgHyl5m" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/10779254/9a62c6f6-7d04-11e5-816f-d0f05f53bb01.jpg" width="310"  height="67"></a>
 <a href="http://pan.baidu.com/s/1nt4Aanf"><img src="https://cloud.githubusercontent.com/assets/13546896/9559326/0e1dcbf8-4dcc-11e5-97d1-5ba21e49e5da.jpg" width="310"  height="124"></a>
