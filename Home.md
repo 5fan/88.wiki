@@ -1,5 +1,5 @@
-★ 本站永久网址 http://Git.io/88 ★
-###一键翻墙 ★ 简单快速的翻墙软件 ★ 即时更新
+✪ 本站永久网址 http://Git.io/88 ✪
+###一键翻墙 ✪ 简单快速的翻墙软件 ✪ 即时更新
 ✓完全免费 &nbsp;&nbsp;&nbsp; ✓免安装  &nbsp;&nbsp;&nbsp;  ✓无插件无广告
 
 <a href="https://git.io/fgp" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/8962833/542b236c-35f7-11e5-9b6b-5ecef4e6a46e.jpg" width="200"  height="60"></a>
