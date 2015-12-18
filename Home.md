@@ -16,6 +16,13 @@
 <a href="http://pan.baidu.com/s/1mgHyl5m" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/10863957/0056d054-7fb4-11e5-8b38-57297d8ef2c2.jpg" width="310"  height="67"></a>
 <a href="http://pan.baidu.com/s/1nt4Aanf"><img src="https://cloud.githubusercontent.com/assets/13546896/10863941/65405180-7fb3-11e5-8c20-34dcaf310576.jpg" width="310"  height="124"></a>
 <a href="http://pan.baidu.com/s/1nt7rZVr" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/10863940/64982c58-7fb3-11e5-9f0b-ed0013d70096.jpg" width="310"  height="124"></a>
+####《新纪元周刊》下载（百度盘）
+<a href="http://pan.baidu.com/s/1bdFaxg"><img src="https://cloud.githubusercontent.com/assets/13546896/11887656/62c48c02-a504-11e5-90a1-c1193266d3ec.jpg" width="210" height="280"></a>
+<a href="http://pan.baidu.com/s/1nun1X9Z"><img src="https://cloud.githubusercontent.com/assets/13546896/11887655/62c342ac-a504-11e5-891a-35f2384c6d4a.jpg" width="210" height="280"></a>
+<a href="http://pan.baidu.com/s/1hqWHlVA"><img src="https://cloud.githubusercontent.com/assets/13546896/11887654/62c2179c-a504-11e5-8c9a-83e5334fa06e.jpg" width="210" height="280"></a>
+<a href="http://pan.baidu.com/s/1kUyvywn"><img src="https://cloud.githubusercontent.com/assets/13546896/11887653/62b59c7e-a504-11e5-8ddb-96ac9a97a59d.jpg" width="210" height="280"></a>
+<a href="http://pan.baidu.com/s/1gdQDAxH"><img src="https://cloud.githubusercontent.com/assets/13546896/11887710/cb22a16c-a504-11e5-8149-032afe7b2a49.jpg" width="210" height="280"></a>
+<a href="http://pan.baidu.com/s/1dEw5Ktz"><img src="https://cloud.githubusercontent.com/assets/13546896/11887711/cb22bfbc-a504-11e5-9125-154082359071.jpg" width="210" height="280"></a>
 #### ▶ 禁闻快览
 #####[【系列特稿】中共卖国·大好河山拱手送人·史上最大卖国政权](https://github.com/znianw/video/issues/1)
 #####[【系列特稿】中共亡党危机](https://github.com/znianw/video/issues/7)
