@@ -8,11 +8,11 @@
 <hr></hr>
 
 ####▶《新纪元周刊》在线阅读（百度盘）
+<a href="http://pan.baidu.com/s/1qWXMNW4"><img src="https://cloud.githubusercontent.com/assets/13546896/11888429/80e93708-a50b-11e5-9238-8ea165c275cc.jpg" width="210" height="280"></a>
 <a href="http://pan.baidu.com/s/1nuhwuIP"><img src="https://cloud.githubusercontent.com/assets/13546896/11887656/62c48c02-a504-11e5-90a1-c1193266d3ec.jpg" width="210" height="280"></a>
 <a href="http://pan.baidu.com/s/1nun1X9Z"><img src="https://cloud.githubusercontent.com/assets/13546896/11887655/62c342ac-a504-11e5-891a-35f2384c6d4a.jpg" width="210" height="280"></a>
 <a href="http://pan.baidu.com/s/1hqWHlVA"><img src="https://cloud.githubusercontent.com/assets/13546896/11887654/62c2179c-a504-11e5-8c9a-83e5334fa06e.jpg" width="210" height="280"></a>
 <a href="http://pan.baidu.com/s/1kUyvywn"><img src="https://cloud.githubusercontent.com/assets/13546896/11887653/62b59c7e-a504-11e5-8ddb-96ac9a97a59d.jpg" width="210" height="280"></a>
-<a href="http://pan.baidu.com/s/1gdQDAxH"><img src="https://cloud.githubusercontent.com/assets/13546896/11887710/cb22a16c-a504-11e5-8149-032afe7b2a49.jpg" width="210" height="280"></a>
 <a href="http://pan.baidu.com/s/1dEw5Ktz"><img src="https://cloud.githubusercontent.com/assets/13546896/11887711/cb22bfbc-a504-11e5-9125-154082359071.jpg" width="210" height="280"></a>
 #### ▶ 精彩禁片在线观看
 <a href="http://pan.baidu.com/s/1ntH8uTF" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/11522345/32a53d00-9884-11e5-8327-d733203d2186.jpg" width="624"  height="161"></a>
