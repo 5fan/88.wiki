@@ -6,6 +6,8 @@
 <a href="http://git.io/2S1IBQ" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/8963614/a7cea12a-35fb-11e5-8285-2c052e5ea386.jpg" width="200"  height="60"  hspace= 15></a>
 <a href="https://git.io/fgp" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/8962833/542b236c-35f7-11e5-9b6b-5ecef4e6a46e.jpg" width="200"  height="60" ></a></p>
 <hr></hr>
+#### 特别推荐
+<a href="http://pan.baidu.com/s/1eRvlOGi" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/12073233/1b29a0b4-b0e2-11e5-8c7c-32a7e2a4fc86.jpg" width="624"  height="161"></a>
 ####▶《新纪元周刊》在线阅读（百度盘）
 <a href="http://pan.baidu.com/s/1dEpMeDb"><img src="https://cloud.githubusercontent.com/assets/13546896/12012776/1f41da22-acd2-11e5-8224-134942fd0501.jpg" width="210" height="280"></a>
 <a href="http://pan.baidu.com/s/1qWXMNW4"><img src="https://cloud.githubusercontent.com/assets/13546896/11888429/80e93708-a50b-11e5-9238-8ea165c275cc.jpg" width="210" height="280"></a>
@@ -14,7 +16,6 @@
 <a href="http://pan.baidu.com/s/1hqWHlVA"><img src="https://cloud.githubusercontent.com/assets/13546896/11887654/62c2179c-a504-11e5-8c9a-83e5334fa06e.jpg" width="210" height="280"></a>
 <a href="http://pan.baidu.com/s/1kUyvywn"><img src="https://cloud.githubusercontent.com/assets/13546896/11887653/62b59c7e-a504-11e5-8ddb-96ac9a97a59d.jpg" width="210" height="280"></a>
 #### ▶ 精彩禁片在线观看
-<a href="http://pan.baidu.com/s/1eRvlOGi" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/12073233/1b29a0b4-b0e2-11e5-8c7c-32a7e2a4fc86.jpg" width="624"  height="161"></a>
 <a href="http://pan.baidu.com/s/1sjVJh3f" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/10943252/a8a86968-82e1-11e5-8200-326465c31df3.jpg" width="624"  height="307"></a>
 <a href="https://github.com/ogate/ogate/blob/master/README.md" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/10863846/308fd338-7faf-11e5-9cad-bd2efe947e06.jpg" width="624"  height="278"></a>
 <a href="http://pan.baidu.com/s/1bnnyzbL" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/10947924/e6d7395a-82f8-11e5-9095-e5f180437388.jpg" width="624"  height="271"></a>
