@@ -8,6 +8,17 @@
 <hr></hr>
 ####▶ 最新剧集（每周更新四集 | 百度盘）
 <a href="http://pan.baidu.com/s/1eRvlOGi" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/12073233/1b29a0b4-b0e2-11e5-8c7c-32a7e2a4fc86.jpg" width="624"  height="161"></a>
+#### ▶ 禁闻快览
+#####[【系列特稿】中共卖国·大好河山拱手送人·史上最大卖国政权](https://github.com/znianw/video/issues/1)
+#####[【系列特稿】中共亡党危机](https://github.com/znianw/video/issues/7)
+#####[【完整版】“擒贼先擒王 抓捕江泽民”系列报导](https://github.com/znianw/video/issues/8)
+#####[【独家】沈阳陆军总院实习医生亲历活摘器官](https://github.com/znianw/video/issues/6)
+<hr></hr>
+#####[【九评共产党】之一](https://github.com/znianw/video/issues/2) · [之二](https://github.com/znianw/video/issues/3) · [之三](https://github.com/znianw/video/issues/4) · [之四](https://github.com/znianw/video/issues/5) · [之五](https://github.com/znianw/video/issues/9) · [之六](https://github.com/znianw/video/issues/10) · [之七](https://github.com/znianw/video/issues/11) · [之八](https://github.com/znianw/video/issues/12) · [之九](https://github.com/znianw/video/issues/13)
+#####[【真相特刊】毒食品为何屡禁不止？澄清谎言与疑问合集](https://github.com/znianw/video/issues/16)
+#####[【独家】揭秘中共庞大系统专窃西方机密](https://github.com/znianw/video/issues/14)
+#####[【完整版】天津大爆炸真相探秘](https://github.com/znianw/video/issues/15)
+<hr></hr>
 ####▶《新纪元周刊》在线阅读（百度盘）
 <a href="http://pan.baidu.com/s/1pK5jIOF"><img src="https://cloud.githubusercontent.com/assets/13546896/12409045/872c525c-be34-11e5-8c34-542476f493a2.jpg" width="210" height="280"></a>
 <a href="http://pan.baidu.com/s/1gdOgMPH"><img src="https://cloud.githubusercontent.com/assets/13546896/12409044/87247956-be34-11e5-86fa-0ad6420b1f7c.jpg" width="210" height="280"></a>
@@ -24,16 +35,6 @@
 <a href="http://pan.baidu.com/s/1mgHyl5m" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/10863957/0056d054-7fb4-11e5-8b38-57297d8ef2c2.jpg" width="310"  height="67"></a>
 <a href="http://pan.baidu.com/s/1nt4Aanf"><img src="https://cloud.githubusercontent.com/assets/13546896/10863941/65405180-7fb3-11e5-8c20-34dcaf310576.jpg" width="310"  height="124"></a>
 <a href="http://pan.baidu.com/s/1nt7rZVr" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/10863940/64982c58-7fb3-11e5-9f0b-ed0013d70096.jpg" width="310"  height="124"></a>
-#### ▶ 禁闻快览
-#####[【系列特稿】中共卖国·大好河山拱手送人·史上最大卖国政权](https://github.com/znianw/video/issues/1)
-#####[【系列特稿】中共亡党危机](https://github.com/znianw/video/issues/7)
-#####[【完整版】“擒贼先擒王 抓捕江泽民”系列报导](https://github.com/znianw/video/issues/8)
-#####[【独家】沈阳陆军总院实习医生亲历活摘器官](https://github.com/znianw/video/issues/6)
-<hr></hr>
-#####[【九评共产党】之一](https://github.com/znianw/video/issues/2) · [之二](https://github.com/znianw/video/issues/3) · [之三](https://github.com/znianw/video/issues/4) · [之四](https://github.com/znianw/video/issues/5) · [之五](https://github.com/znianw/video/issues/9) · [之六](https://github.com/znianw/video/issues/10) · [之七](https://github.com/znianw/video/issues/11) · [之八](https://github.com/znianw/video/issues/12) · [之九](https://github.com/znianw/video/issues/13)
-#####[【真相特刊】毒食品为何屡禁不止？澄清谎言与疑问合集](https://github.com/znianw/video/issues/16)
-#####[【独家】揭秘中共庞大系统专窃西方机密](https://github.com/znianw/video/issues/14)
-#####[【完整版】天津大爆炸真相探秘](https://github.com/znianw/video/issues/15)
 <hr></hr>
 ####软件介绍
 - 无界浏览是建立在GIFT技术平台上的免费翻墙软件，全程超级安全加密，让您访问的网站和浏览的内容无人知晓，并且不会在本机和互联网上留下任何上网痕迹。保护用户的安全及隐私，是我们的第一宗旨和要务。助您隐秘跨越网络封锁，自由登陆世界上任何一家网站。无界浏览的特别镜像技术，让您快速地访问原本速度不高的网站，让翻墙浏览轻松自在。
