@@ -14,7 +14,7 @@
 #####[【系列特稿】中共亡党危机](https://github.com/znianw/video/issues/7)
 #####[【独家】沈阳陆军总院实习医生亲历活摘器官](https://github.com/znianw/video/issues/6)
 <hr></hr>
-####▶《新纪元周刊》在线阅读（百度盘）
+####▶《新纪元周刊》在线阅读（百度盘 | 1月20日更新）
 <a href="http://pan.baidu.com/s/1pK5jIOF"><img src="https://cloud.githubusercontent.com/assets/13546896/12409045/872c525c-be34-11e5-8c34-542476f493a2.jpg" width="210" height="280"></a>
 <a href="http://pan.baidu.com/s/1gdOgMPH"><img src="https://cloud.githubusercontent.com/assets/13546896/12409044/87247956-be34-11e5-86fa-0ad6420b1f7c.jpg" width="210" height="280"></a>
 <a href="http://pan.baidu.com/s/1bnZKhOF"><img src="https://cloud.githubusercontent.com/assets/13546896/12409043/87224046-be34-11e5-9adc-a2c7a81825f6.jpg" width="210" height="280"></a>
