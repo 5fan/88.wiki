@@ -9,12 +9,12 @@
 ####▶ 最新剧集（每周更新四集 | 百度盘）
 <a href="http://pan.baidu.com/s/1eRvlOGi" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/12073233/1b29a0b4-b0e2-11e5-8c7c-32a7e2a4fc86.jpg" width="624"  height="161"></a>
 ####▶《新纪元周刊》在线阅读（百度盘）
+<a href="http://pan.baidu.com/s/1pK5jIOF"><img src="https://cloud.githubusercontent.com/assets/13546896/12409045/872c525c-be34-11e5-8c34-542476f493a2.jpg" width="210" height="280"></a>
+<a href="http://pan.baidu.com/s/1gdOgMPH"><img src="https://cloud.githubusercontent.com/assets/13546896/12409044/87247956-be34-11e5-86fa-0ad6420b1f7c.jpg" width="210" height="280"></a>
+<a href="http://pan.baidu.com/s/1bnZKhOF"><img src="https://cloud.githubusercontent.com/assets/13546896/12409043/87224046-be34-11e5-9adc-a2c7a81825f6.jpg" width="210" height="280"></a>
 <a href="http://pan.baidu.com/s/1dEpMeDb"><img src="https://cloud.githubusercontent.com/assets/13546896/12012776/1f41da22-acd2-11e5-8224-134942fd0501.jpg" width="210" height="280"></a>
 <a href="http://pan.baidu.com/s/1qWXMNW4"><img src="https://cloud.githubusercontent.com/assets/13546896/11888429/80e93708-a50b-11e5-9238-8ea165c275cc.jpg" width="210" height="280"></a>
 <a href="http://pan.baidu.com/s/1nuhwuIP"><img src="https://cloud.githubusercontent.com/assets/13546896/11887656/62c48c02-a504-11e5-90a1-c1193266d3ec.jpg" width="210" height="280"></a>
-<a href="http://pan.baidu.com/s/1nun1X9Z"><img src="https://cloud.githubusercontent.com/assets/13546896/11887655/62c342ac-a504-11e5-891a-35f2384c6d4a.jpg" width="210" height="280"></a>
-<a href="http://pan.baidu.com/s/1hqWHlVA"><img src="https://cloud.githubusercontent.com/assets/13546896/11887654/62c2179c-a504-11e5-8c9a-83e5334fa06e.jpg" width="210" height="280"></a>
-<a href="http://pan.baidu.com/s/1kUyvywn"><img src="https://cloud.githubusercontent.com/assets/13546896/11887653/62b59c7e-a504-11e5-8ddb-96ac9a97a59d.jpg" width="210" height="280"></a>
 #### ▶ 精彩禁片在线观看
 <a href="http://pan.baidu.com/s/1sjVJh3f" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/10943252/a8a86968-82e1-11e5-8200-326465c31df3.jpg" width="624"  height="307"></a>
 <a href="https://github.com/ogate/ogate/blob/master/README.md" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/10863846/308fd338-7faf-11e5-9cad-bd2efe947e06.jpg" width="624"  height="278"></a>
