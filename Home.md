@@ -34,7 +34,6 @@
 <a href="https://github.com/ogate/ogate/blob/master/README.md" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/10863846/308fd338-7faf-11e5-9cad-bd2efe947e06.jpg" width="624"  height="278"></a>
 <a href="http://pan.baidu.com/s/1bnAztrL" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/11157494/b217fbd6-8a1f-11e5-8a03-2093bd249e0c.jpg" width="624"  height="228"></a>
 <a href="http://pan.baidu.com/s/1nt4Aanf"><img src="https://cloud.githubusercontent.com/assets/13546896/10863941/65405180-7fb3-11e5-8c20-34dcaf310576.jpg" width="310"  height="124"></a>
-<a href="http://pan.baidu.com/s/1nt7rZVr" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/10863940/64982c58-7fb3-11e5-9f0b-ed0013d70096.jpg" width="310"  height="124"></a>
 <hr></hr>
 ####持续翻墙方法
 - 收藏本站  `http://Git.io/88`
