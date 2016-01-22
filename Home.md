@@ -7,6 +7,7 @@
 <a href="https://git.io/fgp" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/8962833/542b236c-35f7-11e5-9b6b-5ecef4e6a46e.jpg" width="200"  height="60" ></a></p>
 #### ▶ 最新紀錄片〈義訴〉（起訴江澤民紀實|百度盤）
 <a href="http://pan.baidu.com/s/1eR0JEWq" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/12496385/71b4d332-c063-11e5-8194-bd19d7c69bf6.jpg" width="624"></a>
+<a href="http://pan.baidu.com/s/1nt7rZVr" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/10863940/64982c58-7fb3-11e5-9f0b-ed0013d70096.jpg" width="310"></a>
 #### ▶ 禁闻快览
 #####[【完整版】江泽民的贪腐治军](https://github.com/znianw/video/issues/17)
 #####[【完整版】“擒贼先擒王 抓捕江泽民”系列报导](https://github.com/znianw/video/issues/8)
