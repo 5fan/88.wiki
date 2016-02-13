@@ -12,7 +12,7 @@
 <a href="http://pan.baidu.com/s/1eRmA5ME"><img src="https://cloud.githubusercontent.com/assets/13546896/12707437/72183f60-c862-11e5-843f-1a03543b0ff7.jpg" width="210" height="280"></a>
 <a href="http://pan.baidu.com/s/1pK5jIOF"><img src="https://cloud.githubusercontent.com/assets/13546896/12409045/872c525c-be34-11e5-8c34-542476f493a2.jpg" width="210" height="280"></a>
 #### ▶ 禁闻快览
-##### ① [江泽民的贪腐治军](https://github.com/znianw/video/issues/17)  * [“擒贼先擒王 抓捕江泽民”系列报导](https://github.com/znianw/video/issues/8)  * [【特稿】中共亡党危机](https://github.com/znianw/video/issues/7) 
+##### ❶ [江泽民的贪腐治军](https://github.com/znianw/video/issues/17)  * [“擒贼先擒王 抓捕江泽民”系列报导](https://github.com/znianw/video/issues/8)  * [【特稿】中共亡党危机](https://github.com/znianw/video/issues/7) 
 ##### * [【特稿】中共卖国·大好河山拱手送人·史上最大卖国政权](https://github.com/znianw/video/issues/1)  * [天津大爆炸真相探秘](https://github.com/znianw/video/issues/15)  
 ##### * [【独家】揭秘中共庞大系统专窃西方机密](https://github.com/znianw/video/issues/14)  * [【独家】沈阳陆军总院实习医生亲历活摘器官](https://github.com/znianw/video/issues/6)
 #### ▶ 最新紀錄片〈義訴〉（逾二十萬人在大陸起訴江澤民全紀錄|百度盤）
