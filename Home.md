@@ -11,9 +11,6 @@
 <a href="http://pan.baidu.com/s/1nungbXJ"><img src="https://cloud.githubusercontent.com/assets/13546896/12987628/e88642da-d0ca-11e5-8b5e-e23b2381b7f3.jpg" width="210" height="280"></a>
 <a href="http://pan.baidu.com/s/1eRmA5ME"><img src="https://cloud.githubusercontent.com/assets/13546896/12707437/72183f60-c862-11e5-843f-1a03543b0ff7.jpg" width="210" height="280"></a>
 <a href="http://pan.baidu.com/s/1pK5jIOF"><img src="https://cloud.githubusercontent.com/assets/13546896/12409045/872c525c-be34-11e5-8c34-542476f493a2.jpg" width="210" height="280"></a>
-<a href="http://pan.baidu.com/s/1gdOgMPH"><img src="https://cloud.githubusercontent.com/assets/13546896/12409044/87247956-be34-11e5-86fa-0ad6420b1f7c.jpg" width="210" height="280"></a>
-<a href="http://pan.baidu.com/s/1bnZKhOF"><img src="https://cloud.githubusercontent.com/assets/13546896/12409043/87224046-be34-11e5-9adc-a2c7a81825f6.jpg" width="210" height="280"></a>
-<a href="http://pan.baidu.com/s/1dEpMeDb"><img src="https://cloud.githubusercontent.com/assets/13546896/12012776/1f41da22-acd2-11e5-8224-134942fd0501.jpg" width="210" height="280"></a>
 #### ▶ 禁闻快览
 #####[【完整版】江泽民的贪腐治军](https://github.com/znianw/video/issues/17)
 #####[【完整版】“擒贼先擒王 抓捕江泽民”系列报导](https://github.com/znianw/video/issues/8)
