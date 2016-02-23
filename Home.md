@@ -8,9 +8,9 @@
 
 联系QQ 840330436 欢迎交流
 #### ▶ 新纪元周刊（百度盘）
+<a href="http://pan.baidu.com/s/1i4jVOxB"><img src="https://cloud.githubusercontent.com/assets/13546896/13269224/a12f79c2-da54-11e5-8a97-7ad7c1effc07.jpg" width="210" height="280"></a>
 <a href="http://pan.baidu.com/s/1nungbXJ"><img src="https://cloud.githubusercontent.com/assets/13546896/12987628/e88642da-d0ca-11e5-8b5e-e23b2381b7f3.jpg" width="210" height="280"></a>
 <a href="http://pan.baidu.com/s/1eRmA5ME"><img src="https://cloud.githubusercontent.com/assets/13546896/12707437/72183f60-c862-11e5-843f-1a03543b0ff7.jpg" width="210" height="280"></a>
-<a href="http://pan.baidu.com/s/1pK5jIOF"><img src="https://cloud.githubusercontent.com/assets/13546896/12409045/872c525c-be34-11e5-8c34-542476f493a2.jpg" width="210" height="280"></a>
 #### ▶ 禁闻快览
 ##### ● [江泽民的贪腐治军](https://github.com/znianw/video/issues/17) ● [“擒贼先擒王 抓捕江泽民”系列报导](https://github.com/znianw/video/issues/8) ● [【特稿】中共亡党危机](https://github.com/znianw/video/issues/7) 
 ##### ● [【特稿】中共卖国·大好河山拱手送人·史上最大卖国政权](https://github.com/znianw/video/issues/1) ● [天津大爆炸真相探秘](https://github.com/znianw/video/issues/15)  
