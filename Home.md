@@ -7,6 +7,7 @@
 <a href="https://git.io/fgp" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/8962833/542b236c-35f7-11e5-9b6b-5ecef4e6a46e.jpg" width="200"  height="60" ></a></p>
 
 联系QQ 840330436 欢迎交流
+##### ● [【最新】中国一周大事解读：全面围剿江 习释强硬信号](https://github.com/znianw/truth/issues/12) 
 #### ▶ 新纪元周刊（百度盘）
 <a href="http://pan.baidu.com/s/1o6T6CNS"><img src="https://cloud.githubusercontent.com/assets/13546896/13269224/a12f79c2-da54-11e5-8a97-7ad7c1effc07.jpg" width="210" height="280"></a>
 <a href="http://pan.baidu.com/s/1nungbXJ"><img src="https://cloud.githubusercontent.com/assets/13546896/12987628/e88642da-d0ca-11e5-8b5e-e23b2381b7f3.jpg" width="210" height="280"></a>
