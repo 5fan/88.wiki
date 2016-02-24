@@ -8,6 +8,7 @@
 
 联系QQ： 840330436 | 481045423 | 944416580 欢迎交流
 ##### ● [【最新】中国一周大事解读：全面围剿江 习释强硬信号](https://github.com/znianw/1click/issues/16) 
+##### ● [【专访】葛特曼：活摘器官调查中的那些人与事](https://github.com/znianw/1click/issues/17) 
 #### ▶ 新纪元周刊（百度盘）
 <a href="http://pan.baidu.com/s/1o6T6CNS"><img src="https://cloud.githubusercontent.com/assets/13546896/13269224/a12f79c2-da54-11e5-8a97-7ad7c1effc07.jpg" width="210" height="280"></a>
 <a href="http://pan.baidu.com/s/1nungbXJ"><img src="https://cloud.githubusercontent.com/assets/13546896/12987628/e88642da-d0ca-11e5-8b5e-e23b2381b7f3.jpg" width="210" height="280"></a>
