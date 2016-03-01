@@ -14,7 +14,6 @@
 <a href="http://ec2-52-91-229-183.compute-1.amazonaws.com/pdf/epochweekly/n467.pdf"><img src="https://cloud.githubusercontent.com/assets/13546896/13269224/a12f79c2-da54-11e5-8a97-7ad7c1effc07.jpg" width="210" height="280"></a>
 <a href="http://ec2-52-91-229-183.compute-1.amazonaws.com/pdf/epochweekly/n466.pdf"><img src="https://cloud.githubusercontent.com/assets/13546896/12987628/e88642da-d0ca-11e5-8b5e-e23b2381b7f3.jpg" width="210" height="280"></a>
 ## ▶ 最新紀錄片〈義訴〉（逾二十萬人在大陸起訴江澤民全紀錄|百度盤）
-<a href="http://pan.baidu.com/s/1eR0JEWq" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/12496385/71b4d332-c063-11e5-8194-bd19d7c69bf6.jpg" width="639"></a>
 <a href="https://dctrz7l9ug6uw.cloudfront.net/journey.mp4" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/12541266/c2dfaa26-c2e2-11e5-91ec-4d8cc37f8173.jpg" width="317"></a>
 <a href="https://dctrz7l9ug6uw.cloudfront.net/falsefire.mp4" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/10943252/a8a86968-82e1-11e5-8200-326465c31df3.jpg" width="317"></a>
 <a href="http://pan.baidu.com/s/1bnAztrL" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/11157494/b217fbd6-8a1f-11e5-8a03-2093bd249e0c.jpg" width="639"  height="228"></a>
