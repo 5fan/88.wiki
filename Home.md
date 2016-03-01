@@ -10,9 +10,9 @@
 ##### ● [【最新】中国一周大事解读：全面围剿江 习释强硬信号](https://github.com/znianw/1click/issues/16) 
 ##### ● [【专访】葛特曼：活摘器官调查中的那些人与事](https://github.com/znianw/1click/issues/17) 
 #### ▶ 新纪元周刊
-<a href="http://ec2-52-91-229-183.compute-1.amazonaws.com/pdf/epochweekly/n468.pdf"><img src="https://cloud.githubusercontent.com/assets/13546896/13311028/2688bfe8-db59-11e5-91e3-796fd6e096d7.jpg" width="210" height="280"></a>
-<a href="http://ec2-52-91-229-183.compute-1.amazonaws.com/pdf/epochweekly/n467.pdf"><img src="https://cloud.githubusercontent.com/assets/13546896/13269224/a12f79c2-da54-11e5-8a97-7ad7c1effc07.jpg" width="210" height="280"></a>
-<a href="http://ec2-52-91-229-183.compute-1.amazonaws.com/pdf/epochweekly/n466.pdf"><img src="https://cloud.githubusercontent.com/assets/13546896/12987628/e88642da-d0ca-11e5-8b5e-e23b2381b7f3.jpg" width="210" height="280"></a>
+<a href="https://d1zsng9cxdrwyc.cloudfront.net/pdf/epochweekly/n468.pdf"><img src="https://cloud.githubusercontent.com/assets/13546896/13311028/2688bfe8-db59-11e5-91e3-796fd6e096d7.jpg" width="210" height="280"></a>
+<a href="https://d1zsng9cxdrwyc.cloudfront.net/pdf/epochweekly/n467.pdf"><img src="https://cloud.githubusercontent.com/assets/13546896/13269224/a12f79c2-da54-11e5-8a97-7ad7c1effc07.jpg" width="210" height="280"></a>
+<a href="https://d1zsng9cxdrwyc.cloudfront.net/pdf/epochweekly/n466.pdf"><img src="https://cloud.githubusercontent.com/assets/13546896/12987628/e88642da-d0ca-11e5-8b5e-e23b2381b7f3.jpg" width="210" height="280"></a>
 #### ▶ 大陆禁片
 <a href="https://dctrz7l9ug6uw.cloudfront.net/journey.mp4" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/12541266/c2dfaa26-c2e2-11e5-91ec-4d8cc37f8173.jpg" width="317"></a>
 <a href="https://dctrz7l9ug6uw.cloudfront.net/falsefire.mp4" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/10943252/a8a86968-82e1-11e5-8200-326465c31df3.jpg" width="317"></a>
