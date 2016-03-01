@@ -16,7 +16,7 @@
 <a href="http://bit.do/lvcheng" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/12541266/c2dfaa26-c2e2-11e5-91ec-4d8cc37f8173.jpg" width="317"></a>
 <a href="http://bit.do/weihuo" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/10943252/a8a86968-82e1-11e5-8200-326465c31df3.jpg" width="317"></a>
 <a href="https://github.com/znianw/video/issues/21" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/13417812/31e9da2e-df3d-11e5-8b5b-106fa4495280.jpg" width="639"></a>
-<a href="https://github.com/ogate/ogate/blob/master/README.md" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/10863846/308fd338-7faf-11e5-9cad-bd2efe947e06.jpg" width="639"  height="278"></a>
+<a href="https://github.com/ogate/ogate/blob/master/README.md" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/13417842/70b980a6-df3d-11e5-9d50-871a61e03822.jpg" width="639"></a>
 #### ▶ 禁闻快览
 ##### ● [江泽民的贪腐治军](https://github.com/znianw/video/issues/17) ● [“擒贼先擒王 抓捕江泽民”系列报导](https://github.com/znianw/video/issues/8) ● [【特稿】中共亡党危机](https://github.com/znianw/video/issues/7) 
 ##### ● [【特稿】中共卖国·大好河山拱手送人·史上最大卖国政权](https://github.com/znianw/video/issues/1) ● [天津大爆炸真相探秘](https://github.com/znianw/video/issues/15)  
