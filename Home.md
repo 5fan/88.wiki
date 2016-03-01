@@ -7,7 +7,7 @@
 <a href="https://git.io/fgp" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/8962833/542b236c-35f7-11e5-9b6b-5ecef4e6a46e.jpg" width="200"  height="60" ></a></p>
 
 联系QQ： 840330436 | 481045423 | 944416580 欢迎交流
-##### ● [【最新】中国一周大事解读：中朝关系变 习三路围剿江](https://github.com/znianw/video/issues/20) 
+##### ● [【最新】中国一周大事解读：中朝关系生变后A股暴跌 两会前习近平三路围剿江泽民](https://github.com/znianw/video/issues/20) 
 ##### ● [【专访】葛特曼：活摘器官调查中的那些人与事](https://github.com/znianw/1click/issues/17) 
 #### ▶ 新纪元周刊 · 免费高速在线阅读
 <a href="http://bit.do/N468"><img src="https://cloud.githubusercontent.com/assets/13546896/13311028/2688bfe8-db59-11e5-91e3-796fd6e096d7.jpg" width="210" height="280"></a>
