@@ -26,7 +26,7 @@
 
 #### ▶ 我要三退 
 #####（打开链接需要翻墙，请下载自由门或无界浏览）(http://tuidang.epochtimes.com/)
-<a href="http://tuidang.epochtimes.com/"><img src="https://cloud.githubusercontent.com/assets/13546896/13568753/75a3d3fc-e431-11e5-89df-82f171291716.jpg" width="600"  height="800"></a>
+<a href="http://tuidang.epochtimes.com/"><img src="https://cloud.githubusercontent.com/assets/13546896/13568753/75a3d3fc-e431-11e5-89df-82f171291716.jpg" width="300"  height="400"></a>
 <hr></hr>
 ####持续翻墙方法
 - 收藏本站  `https://Git.io/88`
