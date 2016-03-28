@@ -8,7 +8,7 @@
 
 联系QQ： 840330436 | 481045423 | 944416580 欢迎交流
 ##### ● [【最新】中国一周大事解读：中朝关系生变后A股暴跌 两会前习近平三路围剿江泽民](https://github.com/znianw/video/issues/20) 
-#### ▶ 新纪元周刊 · 免费高速在线阅读
+#### ▶ 新纪元周刊 · 本地高速下载（请点击图片直接下载）
 <a href="https://github.com/znianw/video/files/192622/N473.pdf"><img src="https://cloud.githubusercontent.com/assets/13546896/14093257/96fcb27c-f51a-11e5-9b56-81fce37009e3.jpg" width="157"></a>
 <a href="https://github.com/znianw/video/files/192621/N472.pdf"><img src="https://cloud.githubusercontent.com/assets/13546896/14093256/96f97e5e-f51a-11e5-9044-86e0d74a69b5.jpg" width="157"></a>
 <a href="https://github.com/znianw/video/files/192620/N471.pdf"><img src="https://cloud.githubusercontent.com/assets/13546896/14093255/96f8b08c-f51a-11e5-91b6-26480a141e0e.jpg" width="157"></a>
