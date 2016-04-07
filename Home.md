@@ -9,10 +9,10 @@
 联系QQ： 840330436 | 481045423 | 944416580 欢迎交流
 ##### ● [【最新】中国一周大事解读：习江斗升级 3国级高官危殆](https://github.com/znianw/video/issues/20) 
 #### ▶ 新纪元周刊 · 本地高速下载（请点击图片直接下载）
+<a href="https://github.com/znianw/video/files/208579/N474.pdf"><img src="https://cloud.githubusercontent.com/assets/13546896/14354862/ef17606c-fcac-11e5-8d09-2087c820d1a5.jpg" width="157"></a>
 <a href="https://github.com/znianw/video/files/192622/N473.pdf"><img src="https://cloud.githubusercontent.com/assets/13546896/14093257/96fcb27c-f51a-11e5-9b56-81fce37009e3.jpg" width="157"></a>
 <a href="https://github.com/znianw/video/files/192621/N472.pdf"><img src="https://cloud.githubusercontent.com/assets/13546896/14093256/96f97e5e-f51a-11e5-9044-86e0d74a69b5.jpg" width="157"></a>
 <a href="https://github.com/znianw/video/files/192620/N471.pdf"><img src="https://cloud.githubusercontent.com/assets/13546896/14093255/96f8b08c-f51a-11e5-91b6-26480a141e0e.jpg" width="157"></a>
-<a href="https://github.com/znianw/video/files/192619/N470.pdf"><img src="https://cloud.githubusercontent.com/assets/13546896/14093254/96f6b2f0-f51a-11e5-9681-fefdf14ba5b2.jpg" width="157"></a>
 #### ▶ 大陆禁片 · 免费高速在线观看
 <a href="http://bit.do/lvcheng" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/13417768/d04579f4-df3c-11e5-96d6-1feba792a47a.jpg" width="317"></a>
 <a href="http://bit.do/weihuo" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/10943252/a8a86968-82e1-11e5-8200-326465c31df3.jpg" width="317"></a>
