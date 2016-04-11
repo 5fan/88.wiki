@@ -7,7 +7,8 @@
 <a href="https://git.io/fgp" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/8962833/542b236c-35f7-11e5-9b6b-5ecef4e6a46e.jpg" width="200"  height="60" ></a></p>
 
 联系QQ： 840330436 | 481045423 | 944416580 欢迎交流
-##### ● [【最新】中国一周大事解读：习江斗升级 3国级高官危殆](https://github.com/znianw/video/issues/20) 
+##### ● [【独家】“亚洲最大移植中心”窜起的背后](https://github.com/znianw/video/issues/23) 
+##### ● [【最新】郭案牵出江父子 上海起风暴](https://github.com/znianw/video/issues/20) 
 #### ▶ 新纪元周刊 · 本地高速下载（请点击图片直接下载）
 <a href="https://github.com/znianw/video/files/208579/N474.pdf"><img src="https://cloud.githubusercontent.com/assets/13546896/14354862/ef17606c-fcac-11e5-8d09-2087c820d1a5.jpg" width="157"></a>
 <a href="https://github.com/znianw/video/files/192622/N473.pdf"><img src="https://cloud.githubusercontent.com/assets/13546896/14093257/96fcb27c-f51a-11e5-9b56-81fce37009e3.jpg" width="157"></a>
