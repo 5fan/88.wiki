@@ -29,8 +29,8 @@
 #####[【真相特刊】毒食品为何屡禁不止？澄清谎言与疑问合集](https://github.com/znianw/video/issues/16)
 
 #### ▶ 我要三退 
-#####（打开链接需要翻墙，请下载自由门或无界浏览）(http://tuidang.epochtimes.com/)
-<div align="center"><a href="http://tuidang.epochtimes.com/"><img src="https://cloud.githubusercontent.com/assets/13546896/13568753/75a3d3fc-e431-11e5-89df-82f171291716.jpg" width="400"  height="300"></a>
+##### (https://d8lpk5oj15fw9.cloudfront.net/ogST.aspx)
+<div align="center"><a href="https://d8lpk5oj15fw9.cloudfront.net/ogST.aspx"><img src="https://cloud.githubusercontent.com/assets/13546896/13568753/75a3d3fc-e431-11e5-89df-82f171291716.jpg" width="400"  height="300"></a>
 <hr></hr>
 ####持续翻墙方法
 - 收藏本站  `https://Git.io/88`
