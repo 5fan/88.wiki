@@ -30,7 +30,7 @@
 
 #### ▶ 我要三退 
 ##### (https://d8lpk5oj15fw9.cloudfront.net/ogST.aspx)
-<div align="center"><a href="https://d8lpk5oj15fw9.cloudfront.net/ogST.aspx"><img src="https://cloud.githubusercontent.com/assets/13546896/13568753/75a3d3fc-e431-11e5-89df-82f171291716.jpg" width="400"  height="300"></a>
+<div align="center"><a href="https://d8lpk5oj15fw9.cloudfront.net/ogST.aspx"><img src="https://cloud.githubusercontent.com/assets/13546896/14969643/6736f704-1091-11e6-953e-d3b55b4ff291.jpg" width="700"></a>
 <hr></hr>
 ####持续翻墙方法
 - 收藏本站  `https://Git.io/88`
