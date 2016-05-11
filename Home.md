@@ -10,10 +10,10 @@
 ##### ● [【独家】“亚洲最大移植中心”窜起的背后](https://github.com/znianw/video/issues/23) 
 ##### ● [【最新】郭案牵出江父子 上海起风暴](https://github.com/znianw/video/issues/20) 
 #### ▶ 新纪元周刊 · 本地高速下载（请点击图片直接下载）
+<a href="https://github.com/znianw/video/files/258403/N478.pdf"><img src="https://cloud.githubusercontent.com/assets/13546896/15167563/e0e768c4-16f7-11e6-8423-08706c8277fe.jpg" width="157"></a>
+<a href="https://github.com/znianw/video/files/258402/N477.pdf"><img src="https://cloud.githubusercontent.com/assets/13546896/15167562/e0e4067a-16f7-11e6-8562-b6a6640bf4a0.jpg" width="157"></a>
 <a href="https://github.com/znianw/video/files/224048/N476.pdf"><img src="https://cloud.githubusercontent.com/assets/13546896/14608919/8aff8ec2-0555-11e6-9425-f3452d6f9065.jpg" width="157"></a>
 <a href="https://github.com/znianw/video/files/224047/N475.pdf"><img src="https://cloud.githubusercontent.com/assets/13546896/14608918/8aff6f5a-0555-11e6-9641-589041bf22a3.jpg" width="157"></a>
-<a href="https://github.com/znianw/video/files/208579/N474.pdf"><img src="https://cloud.githubusercontent.com/assets/13546896/14354862/ef17606c-fcac-11e5-8d09-2087c820d1a5.jpg" width="157"></a>
-<a href="https://github.com/znianw/video/files/192622/N473.pdf"><img src="https://cloud.githubusercontent.com/assets/13546896/14093257/96fcb27c-f51a-11e5-9b56-81fce37009e3.jpg" width="157"></a>
 #### ▶ 我要三退 
 <div align="left"><a href="https://d8lpk5oj15fw9.cloudfront.net/ogST.aspx"><img src="https://cloud.githubusercontent.com/assets/13546896/14969967/72e4b58a-1093-11e6-98e0-1d076b8a0514.jpg" width="639"></a>
 #### ▶ 大陆禁片 · 免费高速在线观看
