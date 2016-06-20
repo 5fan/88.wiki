@@ -15,7 +15,7 @@
 <a href="https://github.com/5fan/5fan/files/295891/N480.pdf"><img src="https://cloud.githubusercontent.com/assets/13546896/15750510/b9817972-28b4-11e6-8881-7ed91c629387.jpg" width="157"></a>
 <a href="https://github.com/znianw/video/files/258406/N479.pdf"><img src="https://cloud.githubusercontent.com/assets/13546896/15167644/9716867a-16f8-11e6-8176-6e07d72a1712.jpg" width="157"></a>
 #### ▶ 我要三退 
-<div align="left"><a href="https://dxkde5k4indt6.cloudfront.net/ogST.aspx"><img src="https://cloud.githubusercontent.com/assets/13546896/14969967/72e4b58a-1093-11e6-98e0-1d076b8a0514.jpg" width="639"></a>
+<div align="left"><a href="https://dxkde5k4indt6.cloudfront.net/ogST.aspx?from=88"><img src="https://cloud.githubusercontent.com/assets/13546896/14969967/72e4b58a-1093-11e6-98e0-1d076b8a0514.jpg" width="639"></a>
 #### ▶ 大陆禁片 · 免费高速在线观看
 <a href="https://mega.nz/#!gMQGSLJC!STtLON38_HfZ5HZGtt7LA04k9tK3WL7-0P1v0vZpFPU" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/12496385/71b4d332-c063-11e5-8194-bd19d7c69bf6.jpg" width="639"></a>
 <a href="http://bit.do/lvcheng" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/13417768/d04579f4-df3c-11e5-96d6-1feba792a47a.jpg" width="317"></a>
