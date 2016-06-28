@@ -8,6 +8,7 @@
 
 联系QQ： 840330436 | 481045423 | 944416580 欢迎交流
 ##### ● [美国343号决议案背后的血与泪：九个疑似活摘器官受害者案例](https://github.com/5fan/88/issues/26) 
+##### ● [中共强摘器官曝光10年 国际议案谴责不断](https://github.com/5fan/88/issues/27)
 ##### ● [【独家】“亚洲最大移植中心”窜起的背后](https://github.com/znianw/video/issues/23) 
 ##### ● [【最新】习抓江不是问题 何日动手有玄机](https://github.com/znianw/video/issues/20) 
 #### ▶ 新纪元周刊 · 本地高速下载（请点击图片直接下载）
