@@ -7,6 +7,7 @@
 <a href="https://git.io/fgp" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/8962833/542b236c-35f7-11e5-9b6b-5ecef4e6a46e.jpg" width="200"  height="60" ></a></p>
 
 联系QQ： 840330436 | 481045423 | 944416580 欢迎交流
+##### ● [美国343号决议案背后的血与泪：九个疑似活摘器官受害者案例](https://github.com/5fan/88/issues/26) 
 ##### ● [【独家】“亚洲最大移植中心”窜起的背后](https://github.com/znianw/video/issues/23) 
 ##### ● [【最新】习抓江不是问题 何日动手有玄机](https://github.com/znianw/video/issues/20) 
 #### ▶ 新纪元周刊 · 本地高速下载（请点击图片直接下载）
