@@ -13,10 +13,10 @@
 ##### ● [【独家】“亚洲最大移植中心”窜起的背后](https://github.com/znianw/video/issues/23) 
 ##### ● [【最新】习抓江不是问题 何日动手有玄机](https://github.com/znianw/video/issues/20) 
 #### ▶ 新纪元周刊 · 本地高速下载（请点击图片直接下载）
-<a href="https://github.com/5fan/5fan/files/295932/N482.pdf"><img src="https://cloud.githubusercontent.com/assets/13546896/15750509/b96df4e2-28b4-11e6-825a-0e7180df12ab.jpg" width="157"></a>
-<a href="https://github.com/5fan/5fan/files/295892/N481.pdf"><img src="https://cloud.githubusercontent.com/assets/13546896/15750508/b9630cda-28b4-11e6-9af5-222d0c435c15.jpg" width="157"></a>
-<a href="https://github.com/5fan/5fan/files/295891/N480.pdf"><img src="https://cloud.githubusercontent.com/assets/13546896/15750510/b9817972-28b4-11e6-8881-7ed91c629387.jpg" width="157"></a>
-<a href="https://github.com/znianw/video/files/258406/N479.pdf"><img src="https://cloud.githubusercontent.com/assets/13546896/15167644/9716867a-16f8-11e6-8176-6e07d72a1712.jpg" width="157"></a>
+<a href="https://github.com/5fan/88/files/338253/N486.pdf"><img src="https://cloud.githubusercontent.com/assets/13546896/16436020/7380d922-3d68-11e6-8ec2-5dd885f93406.jpg" width="157"></a>
+<a href="https://github.com/5fan/88/files/338252/N485.pdf"><img src="https://cloud.githubusercontent.com/assets/13546896/16436019/72c505a8-3d68-11e6-826e-9a5094cded86.jpg" width="157"></a>
+<a href="https://github.com/5fan/88/files/338251/N484.pdf"><img src="https://cloud.githubusercontent.com/assets/13546896/16436018/72bb687c-3d68-11e6-9984-8f2befec72b6.jpg" width="157"></a>
+<a href="https://github.com/5fan/88/files/338250/N483.pdf"><img src="https://cloud.githubusercontent.com/assets/13546896/16436016/71f73b64-3d68-11e6-9f2b-da686f6405fe.jpg" width="157"></a>
 #### ▶ 我要三退 
 <div align="left"><a href="https://dxkde5k4indt6.cloudfront.net/ogST.aspx?from=88"><img src="https://cloud.githubusercontent.com/assets/13546896/14969967/72e4b58a-1093-11e6-98e0-1d076b8a0514.jpg" width="639"></a>
 #### ▶ 大陆禁片 · 免费高速在线观看
