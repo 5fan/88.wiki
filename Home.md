@@ -7,6 +7,7 @@
 <a href="https://git.io/fgp" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/8962833/542b236c-35f7-11e5-9b6b-5ecef4e6a46e.jpg" width="200"  height="60" ></a></p>
 
 联系QQ： 840330436 | 481045423 | 944416580 欢迎交流
+<a href="https://dctrz7l9ug6uw.cloudfront.net/Res343.mp4" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/16456023/688f9806-3de4-11e6-92c3-3637d55830f9.gif" width="639"></a>
 ##### ● [美国343号决议案背后的血与泪：九个疑似活摘器官受害者案例](https://github.com/5fan/88/issues/26) 
 ##### ● [中共强摘器官曝光10年 国际议案谴责不断](https://github.com/5fan/88/issues/27)
 ##### ● [【诉江大潮】河北保定2370人签名支持控告江泽民](https://github.com/5fan/88/issues/28)
@@ -20,7 +21,6 @@
 #### ▶ 我要三退 
 <div align="left"><a href="https://dxkde5k4indt6.cloudfront.net/ogST.aspx?from=88"><img src="https://cloud.githubusercontent.com/assets/13546896/14969967/72e4b58a-1093-11e6-98e0-1d076b8a0514.jpg" width="639"></a>
 #### ▶ 大陆禁片 · 免费高速在线观看
-<a href="https://dctrz7l9ug6uw.cloudfront.net/Res343.mp4" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/16456023/688f9806-3de4-11e6-92c3-3637d55830f9.gif" width="639"></a>
 <a href="http://bit.do/lvcheng" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/13417768/d04579f4-df3c-11e5-96d6-1feba792a47a.jpg" width="317"></a>
 <a href="http://bit.do/weihuo" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/10943252/a8a86968-82e1-11e5-8200-326465c31df3.jpg" width="317"></a>
 <a href="https://github.com/znianw/video/issues/22" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/14063699/493d97f6-f3ab-11e5-9451-3255023a79a5.jpg" width="639"></a>
