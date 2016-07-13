@@ -14,7 +14,7 @@
 #### ● [中共强摘器官曝光10年 国际议案谴责不断](https://github.com/5fan/88/issues/27)
 #### ● [【诉江大潮】河北保定2370人签名支持控告江泽民](https://github.com/5fan/88/issues/28)
 #### ● [【独家】“亚洲最大移植中心”窜起的背后](https://github.com/znianw/video/issues/23) 
-#### ● [【最新】习抓江不是问题 何日动手有玄机](https://github.com/znianw/video/issues/20) 
+#### ● [【一周大事解读】江派众高官势危 习或废常委制](https://github.com/znianw/video/issues/20) 
 #### ▶ 新纪元周刊 · 本地高速下载（请点击图片直接下载）
 <a href="https://github.com/5fan/88/files/338253/N486.pdf"><img src="https://cloud.githubusercontent.com/assets/13546896/16436020/7380d922-3d68-11e6-8ec2-5dd885f93406.jpg" width="157"></a>
 <a href="https://github.com/5fan/88/files/338252/N485.pdf"><img src="https://cloud.githubusercontent.com/assets/13546896/16436019/72c505a8-3d68-11e6-826e-9a5094cded86.jpg" width="157"></a>
