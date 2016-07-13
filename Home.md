@@ -16,10 +16,10 @@
 #### ● [【诉江大潮】河北保定2370人签名支持控告江泽民](https://github.com/5fan/88/issues/28)
 #### ● [【独家】“亚洲最大移植中心”窜起的背后](https://github.com/znianw/video/issues/23) 
 #### ▶ 新纪元周刊 · 本地高速下载（请点击图片直接下载）
+<a href="https://github.com/5fan/5fan/files/362235/N488.pdf"><img src="https://cloud.githubusercontent.com/assets/13546896/16815880/ba949928-4909-11e6-9631-033fd1ece615.jpg" width="157"></a>
+<a href="https://github.com/5fan/5fan/files/362236/N487.pdf"><img src="https://cloud.githubusercontent.com/assets/13546896/16815881/ba9acb36-4909-11e6-8a97-346e1da7fa72.jpg" width="157"></a>
 <a href="https://github.com/5fan/88/files/338253/N486.pdf"><img src="https://cloud.githubusercontent.com/assets/13546896/16436020/7380d922-3d68-11e6-8ec2-5dd885f93406.jpg" width="157"></a>
 <a href="https://github.com/5fan/88/files/338252/N485.pdf"><img src="https://cloud.githubusercontent.com/assets/13546896/16436019/72c505a8-3d68-11e6-826e-9a5094cded86.jpg" width="157"></a>
-<a href="https://github.com/5fan/88/files/338251/N484.pdf"><img src="https://cloud.githubusercontent.com/assets/13546896/16436018/72bb687c-3d68-11e6-9984-8f2befec72b6.jpg" width="157"></a>
-<a href="https://github.com/5fan/88/files/338250/N483.pdf"><img src="https://cloud.githubusercontent.com/assets/13546896/16436016/71f73b64-3d68-11e6-9f2b-da686f6405fe.jpg" width="157"></a>
 #### ▶ 我要三退 
 <div align="left"><a href="https://dxkde5k4indt6.cloudfront.net/ogST.aspx?from=88"><img src="https://cloud.githubusercontent.com/assets/13546896/14969967/72e4b58a-1093-11e6-98e0-1d076b8a0514.jpg" width="639"></a>
 #### ▶ 大陆禁片 · 免费高速在线观看
