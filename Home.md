@@ -13,7 +13,7 @@
 #### ● [【诉江大潮】河北保定2370人签名支持控告江泽民](https://github.com/5fan/88/issues/28)
 #### ● [【独家】“亚洲最大移植中心”窜起的背后](https://github.com/znianw/video/issues/23) 
 #### ▶ 经典禁片
-<a href="https://dctrz7l9ug6uw.cloudfront.net/falsefire.mp4" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/16892759/5f28c200-4aec-11e6-8364-f04cb187fa92.jpg" width="639"></a>
+<a href="https://dctrz7l9ug6uw.cloudfront.net/falsefire.mp4" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/17031401/f8cb1b84-4f41-11e6-8ee7-c43c32d458a1.jpg" width="639"></a>
 #### ▶ 新纪元周刊 · 本地高速下载（请点击图片直接下载）
 <a href="https://github.com/5fan/5fan/files/362235/N488.pdf"><img src="https://cloud.githubusercontent.com/assets/13546896/16815880/ba949928-4909-11e6-9631-033fd1ece615.jpg" width="157"></a>
 <a href="https://github.com/5fan/5fan/files/362236/N487.pdf"><img src="https://cloud.githubusercontent.com/assets/13546896/16815881/ba9acb36-4909-11e6-8a97-346e1da7fa72.jpg" width="157"></a>
