@@ -8,7 +8,7 @@
 <a href="http://git.io/2S1IBQ" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/8963614/a7cea12a-35fb-11e5-8285-2c052e5ea386.jpg" width="200"  height="60" hspace="15"></a>
 <a href="https://git.io/fgp" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/8962833/542b236c-35f7-11e5-9b6b-5ecef4e6a46e.jpg" width="200"  height="60" ></a></p>
 #### ▶ 经典禁片
-<a href="https://dctrz7l9ug6uw.cloudfront.net/falsefire.mp4" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/16824848/09dc8f30-493d-11e6-9932-2c062c8f1c5d.jpg" width="639"></a>
+<a href="https://dctrz7l9ug6uw.cloudfront.net/falsefire.mp4" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/16892759/5f28c200-4aec-11e6-8364-f04cb187fa92.jpg" width="639"></a>
 #### ● [【一周大事解读】江派众高官势危 习或废常委制](https://github.com/znianw/video/issues/20) 
 #### ● [美国343号决议案背后的血与泪：九个疑似活摘器官受害者案例](https://github.com/5fan/88/issues/26) 
 #### ● [中共强摘器官曝光10年 国际议案谴责不断](https://github.com/5fan/88/issues/27)
