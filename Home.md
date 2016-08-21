@@ -1,7 +1,7 @@
 ✪ 本站永久网址 https://Git.io/88 ✪
 ## 一键翻墙 ✪ 简单快速的翻墙软件 ✪ 即时更新
-联系方式 ![QQ](https://cloud.githubusercontent.com/assets/13546896/17049389/1688b0e0-4fbb-11e6-8df2-12015de2f1f0.png)
-  2631264995 &nbsp;&nbsp;&nbsp; ![1463625738660151155](https://cloud.githubusercontent.com/assets/13546896/17049462/7918aabc-4fbb-11e6-99ef-246386fd053d.png)     152968657 （欢迎交流）
+![QQ](https://cloud.githubusercontent.com/assets/13546896/17049389/1688b0e0-4fbb-11e6-8df2-12015de2f1f0.png)
+  2631264995 &nbsp;&nbsp;&nbsp; ![1463625738660151155](https://cloud.githubusercontent.com/assets/13546896/17049462/7918aabc-4fbb-11e6-99ef-246386fd053d.png)     152968657 欢迎交流
 
 <a href="http://git.io/HNvvvQ"><img src="https://cloud.githubusercontent.com/assets/13546896/17835747/7af79952-6748-11e6-9fba-3f35547cc396.png" width="210"></a>
 <a href="http://git.io/2S1IBQ" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/17835746/7a5bdcec-6748-11e6-8297-92cf3f71ad2d.png" width="210"></a>
@@ -31,7 +31,4 @@
 ##### ● [【特稿】中共卖国·大好河山拱手送人·史上最大卖国政权](https://github.com/znianw/video/issues/1) ● [天津大爆炸真相探秘](https://github.com/znianw/video/issues/15)  
 ##### ● [【独家】揭秘中共庞大系统专窃西方机密](https://github.com/znianw/video/issues/14) ● [【独家】沈阳陆军总院实习医生亲历活摘器官](https://github.com/znianw/video/issues/6)
 #####[【九评共产党】之一](https://github.com/znianw/video/issues/2) · [之二](https://github.com/znianw/video/issues/3) · [之三](https://github.com/znianw/video/issues/4) · [之四](https://github.com/znianw/video/issues/5) · [之五](https://github.com/znianw/video/issues/9) · [之六](https://github.com/znianw/video/issues/10) · [之七](https://github.com/znianw/video/issues/11) · [之八](https://github.com/znianw/video/issues/12) · [之九](https://github.com/znianw/video/issues/13)
-#####[【真相特刊】毒食品为何屡禁不止？澄清谎言与疑问合集](https://github.com/znianw/video/issues/16)
-####持续翻墙方法
-- 收藏本站  `https://Git.io/88`
-- 邮箱索取 `51@555111.info` 发送一封任意主题的空白信至该邮箱，即可收到最新版翻墙软件。若使用国内邮箱无法收到回信，请用海外邮箱再试一次，肯定能收到。
+#####[【真相特刊】毒食
