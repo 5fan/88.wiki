@@ -1,7 +1,7 @@
 ✪ 本站永久网址 https://Git.io/88 ✪
 ## 一键翻墙 ✪ 简单快速的翻墙软件 ✪ 即时更新
 欢迎交流 ![QQ](https://cloud.githubusercontent.com/assets/13546896/17049389/1688b0e0-4fbb-11e6-8df2-12015de2f1f0.png)
-  2631264995 &nbsp;&nbsp;&nbsp; ![1463625738660151155](https://cloud.githubusercontent.com/assets/13546896/17049462/7918aabc-4fbb-11e6-99ef-246386fd053d.png)     152968657
+  3490166426 &nbsp;&nbsp;&nbsp; ![1463625738660151155](https://cloud.githubusercontent.com/assets/13546896/17049462/7918aabc-4fbb-11e6-99ef-246386fd053d.png)     freeland_2016
 
 <a href="http://git.io/HNvvvQ"><img src="https://cloud.githubusercontent.com/assets/19661132/17992168/29e8718e-6b13-11e6-800a-4e3929e01486.png" width="210"></a>
 <a href="http://git.io/2S1IBQ" target="_blank"><img src="https://cloud.githubusercontent.com/assets/19661132/17992172/2b61f30a-6b13-11e6-8d18-5ca73f61eed3.png" width="210"></a>
